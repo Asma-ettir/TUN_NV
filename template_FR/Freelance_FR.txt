@@ -1,0 +1,22 @@
+Contrat de Travail Indépendant
+
+Entre les soussignés :
+
+1. L'Institution : [Insérer Nom de l'Institution] 
+Secteur d'Activité : [Insérer Secteur d'Activité]
+Identifiant Fiscal : [Insérer Identifiant Fiscal] 
+Siège Social : [Insérer Adresse Sociale] 
+Représentant Légal : [Insérer Nom du Représentant Légal],
+
+D'une part, en sa qualité de Bénéficiaire et Première Partie.
+
+2. M./Mme [Insérer Nom du Freelancer] né(e) à [Insérer Lieu de Naissance] le [Insérer Date de Naissance] et titulaire de 
+Carte d'Identité numéro [Insérer Numéro de Carte d'Identité] et résidant à [Insérer Adresse].
+D'autre part, en sa qualité d'Exécutant Indépendant et Seconde Partie.
+Considérant que la Seconde Partie possède une expertise spécifique dans le domaine de [Insérer Domaine d'Expertise], et le désir de la Première Partie de bénéficier de l'expertise de la Seconde Partie dans ce domaine, ils ont convenu de :
+La Seconde Partie fournissant son service consistant en [Insérer Description du Service] dans un délai de [Insérer Délai ou Durée],
+En échange d'un montant de [Insérer Montant] [Insérer Devise], que la Première Partie lui remet le [Insérer Date de Paiement] comme délai final de paiement.
+
+Établi à [Insérer Lieu], le [Insérer Date du Contrat].
+
+Signature du Bénéficiaire			        	                                      Signature de l'Exécutant Indépendant

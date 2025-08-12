@@ -1,0 +1,24 @@
+Contrat de Bail Résidentiel
+Entre les soussignés :
+1. M./Mme [Insérer Nom du Bailleur], né(e) à [Insérer Lieu de Naissance] le [Insérer Date de Naissance], titulaire de la carte d’identité nationale numéro [Insérer Numéro de Carte d’Identité], domicilié(e) à [Insérer Adresse du Bailleur].
+Ci-après dénommé(e) le Bailleur.
+2. M./Mme [Insérer Nom du Locataire], né(e) à [Insérer Lieu de Naissance Locataire] le [Insérer Date de Naissance Locataire], titulaire de la carte d’identité nationale numéro [Insérer Numéro de Carte du Locataire].
+Ci-après dénommé(e) le Locataire.
+Les parties ont convenu et accepté ce qui suit :
+
+Article 1 : En vertu de ce contrat, le Bailleur loue au Locataire, qui accepte, un local résidentiel constitué de l’ensemble du bien situé à [Insérer Adresse du Bien], comprenant [Insérer Nombre de Chambres] chambres, [Insérer Nombre de Salons] salon(s), [Insérer Nombre de Cuisines] cuisine(s) et [Insérer Nombre de Salles de Bain] salle(s) de bain, que le Locataire déclare expressément occuper personnellement et de manière continue en tant que Locataire qui l’accepte.
+Article 2 : Le bail est conclu pour une durée de [Insérer Durée du Bail] mois, renouvelable implicitement et automatiquement avec l’accord des parties, commençant le [Insérer Date de Début] et se terminant le [Insérer Date de Fin].
+Article 3 : Le loyer est fixé à [Insérer Montant du Loyer] [Insérer Devise] par mois, payable au début de chaque mois. Après cette période, le contrat peut être renouvelé si souhaité, conformément aux lois et règlements en vigueur, sans dépasser une augmentation de cinq pour cent (5 %) ou tout pourcentage maximum autorisé par la loi locale, sur la base du loyer précédent.
+Article 4 : Ce contrat prend fin conformément aux procédures prévues par la loi. La partie souhaitant résilier le contrat avant son terme doit notifier l’autre partie par acte notarié au moins deux mois à l’avance.
+Article 5 : Le Locataire reconnaît avoir reçu le local en bon état et s’engage à le restituer à la fin du bail dans le même état. Le Bailleur reconnaît avoir reçu [Insérer Montant de la Caution] [Insérer Devise] comme garantie d’utilisation, remboursable au Locataire à la restitution du local, à condition qu’aucun dommage n’ait été causé ; sinon, le coût des réparations nécessaires pour remettre le local dans son état initial sera déduit, le Bailleur se réservant le droit de réclamer des dommages supplémentaires si la perte dépasse le montant de la caution.
+Article 6 : Le Bailleur doit fournir au Locataire un compteur électrique, et le Locataire est responsable du paiement des frais de consommation d’électricité et des frais liés à une éventuelle coupure ou remise en service, ainsi que des obligations fiscales telles que les frais de nettoyage et municipaux, à l’exception de la retenue à la source imposée au Bailleur.
+Article 7 : Le Locataire est interdit de modifier le local loué, en tout ou en partie, ou d’y apporter d’autres changements sans le consentement écrit préalable du Bailleur, et ne peut l’utiliser à d’autres fins que celles prévues. Le Locataire est responsable de tous les dommages causés par sa faute, et toutes les réparations et améliorations effectuées par le Locataire sur le local appartiennent au Bailleur sans compensation.
+Article 8 : Le Locataire ne doit pas adopter un comportement déshonorant dans le local et est strictement interdit d’introduire des matériaux susceptibles de causer des dommages au local ou aux voisins, restant seul responsable des préjudices résultant de sa faute.
+Article 9 : Le Locataire ne peut, sous aucune circonstance, sous-louer ou prêter le local loué à un tiers, même temporairement ou pour des raisons bienveillantes.
+Article 10 : En cas d’effondrement, de fuite d’eau provenant de l’étage supérieur ou d’autres incidents imprévus, le Locataire doit informer le Bailleur, qui doit rapidement remédier à la situation et effectuer les réparations, sauf si elles dépassent les limites habituelles.
+Article 11 : Le Bailleur ou son représentant a le droit d’inspecter le bien et d’effectuer des réparations sans opposition du Locataire, qui n’a pas le droit de réclamer une compensation ou une réduction de loyer si les réparations ne dépassent pas la durée habituelle.
+Article 12 : Le Locataire est tenu de payer tous les frais nécessaires à l’exécution de ce contrat, y compris les frais de rédaction et d’enregistrement.
+
+Établi à [Insérer Lieu du Contrat], le [Insérer Date du Contrat].
+
+Signature du Bailleur                                               Signature du Locataire

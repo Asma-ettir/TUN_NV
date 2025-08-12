@@ -1,0 +1,20 @@
+Non-Disclosure Agreement
+Between the undersigned:
+1. Mr./Ms. [Insert Name of Information Owner], born in [Insert Place of Birth] on [Insert Date of Birth], holder of national identity card number [Insert ID Number], residing at [Insert Address of Information Owner], email: [Insert Email Address].
+Hereinafter referred to as the Information Owner or the First Party.
+2. Mr./Ms. [Insert Name of Information Recipient], born in [Insert Recipient Place of Birth] on [Insert Recipient Date of Birth], holder of national identity card number [Insert Recipient ID Number], residing at [Insert Address of Information Recipient], email: [Insert Recipient Email Address].
+Hereinafter referred to as the Information Recipient or the Second Party.
+The parties have agreed and consented not to disclose confidential information shared by the First Party with the Second Party under the following provisions:
+
+Article 1: Confidential information includes any information, in any form, disclosed by the First Party or their representative to the Second Party for the purposes of their collaboration and classified as confidential or noted as non-disclosable due to its sensitive nature.
+Article 2: The Second Party acknowledges that all confidential information belongs to the First Party, and its disclosure to the Second Party does not grant any rights to such information, which is provided as-is without warranties or other obligations.
+Article 3: The Second Party is obligated not to use or exploit confidential information for any purpose other than the intended collaboration, except with explicit written consent from the First Party.
+Article 4: The Second Party must limit and restrict the disclosure of confidential information to its employees and affiliates on a need-to-know basis and refrain from disclosing any confidential information to any person except as expressly stated in this agreement. The Second Party is obligated to protect confidential information using protection standards no less stringent than those used for its own confidential information, and to store, handle, and manage it in a manner that prevents unauthorized disclosure or use. Notwithstanding the above, the Second Party may disclose information pursuant to a court order, provided they immediately notify the First Party in writing.
+Article 5: The First Party may, at any time, request in writing that the Second Party return or destroy any written or electronic confidential information previously disclosed under this agreement, along with a written undertaking not to retain any materials or copies, directly or indirectly, in their possession or control. The Second Party must comply with such requests within seven days of receipt.
+Article 6: The Second Party acknowledges that any breach or violation of this agreement’s clauses may subject them to legal liability and potential compensation for resulting losses.
+Article 7: This agreement remains in effect for [Insert Agreement Duration] years from the date of signing.
+Article 8: This agreement and the relationship between the parties are subject to Tunisian law.
+
+Executed in [Insert Place of Contract], on [Insert Date of Contract].
+
+Signature of the Information Owner                                               Signature of the Information Recipient

@@ -1,0 +1,20 @@
+Accord de Non-Divulgation
+Entre les soussignés :
+1. M./Mme [Insérer Nom du Propriétaire de l’Information], né(e) à [Insérer Lieu de Naissance] le [Insérer Date de Naissance], titulaire de la carte d’identité nationale numéro [Insérer Numéro de Carte d’Identité], domicilié(e) à [Insérer Adresse du Propriétaire de l’Information], courriel : [Insérer Adresse Courriel].
+Ci-après dénommé(e) le Propriétaire de l’Information ou la Première Partie.
+2. M./Mme [Insérer Nom du Destinataire de l’Information], né(e) à [Insérer Lieu de Naissance Destinataire] le [Insérer Date de Naissance Destinataire], titulaire de la carte d’identité nationale numéro [Insérer Numéro de Carte du Destinataire], domicilié(e) à [Insérer Adresse du Destinataire de l’Information], courriel : [Insérer Adresse Courriel Destinataire].
+Ci-après dénommé(e) le Destinataire de l’Information ou la Seconde Partie.
+Les parties ont convenu et accepté de ne pas divulguer les informations confidentielles partagées par la Première Partie avec la Seconde Partie selon les dispositions suivantes :
+
+Article 1 : Les informations confidentielles incluent toute information, sous quelque forme que ce soit, divulguée par la Première Partie ou son représentant à la Seconde Partie dans le cadre de leur collaboration et classée comme confidentielle ou signalée comme non-divulguable en raison de sa nature sensible.
+Article 2 : La Seconde Partie reconnaît que toutes les informations confidentielles appartiennent à la Première Partie et que leur divulgation à la Seconde Partie ne lui confère aucun droit sur ces informations, qui sont fournies telles quelles sans garanties ni autres obligations.
+Article 3 : La Seconde Partie s’engage à ne pas utiliser ou exploiter les informations confidentielles à d’autres fins que celles de la collaboration, sauf avec le consentement écrit explicite de la Première Partie.
+Article 4 : La Seconde Partie doit limiter et restreindre la divulgation des informations confidentielles à ses employés et affiliés sur une base de besoin de savoir et s’abstenir de divulguer toute information confidentielle à toute personne, sauf disposition expresse dans cet accord. La Seconde Partie s’engage à protéger les informations confidentielles en utilisant des normes de protection au moins aussi strictes que celles utilisées pour ses propres informations confidentielles, et à les stocker, gérer et manipuler de manière à empêcher leur divulgation ou utilisation non autorisée. Nonobstant ce qui précède, la Seconde Partie peut divulguer des informations en vertu d’une ordonnance judiciaire, à condition d’en informer immédiatement la Première Partie par écrit.
+Article 5 : La Première Partie peut, à tout moment, demander par écrit à la Seconde Partie de restituer ou de détruire toute information confidentielle écrite ou électronique précédemment divulguée dans le cadre de cet accord, accompagnée d’un engagement écrit de ne conserver aucun matériel ou copie, directement ou indirectement, en sa possession ou sous son contrôle. La Seconde Partie doit se conformer à ces demandes dans un délai de sept jours à compter de leur réception.
+Article 6 : La Seconde Partie reconnaît que tout manquement ou violation des clauses de cet accord peut l’exposer à une responsabilité juridique et à une éventuelle indemnisation pour les pertes en résultant.
+Article 7 : Cet accord reste en vigueur pendant [Insérer Durée de l’Accord] années à compter de la date de signature.
+Article 8 : Cet accord et la relation entre les parties sont soumis à la loi tunisienne.
+
+Établi à [Insérer Lieu du Contrat], le [Insérer Date du Contrat].
+
+Signature du Propriétaire de l’Information                                               Signature du Destinataire de l’Information

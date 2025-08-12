@@ -1,0 +1,41 @@
+Service Contract
+Between the undersigned:
+The company [Insert Client Company Name], a [Insert Client Company Type] company, headquartered at [Insert Client Company Address], with unique identifier in the national business registry number [Insert Client Tax ID].
+Represented by [Insert Name of Client Representative].
+Hereinafter referred to as the Client.
+And
+The company [Insert Provider Company Name], a [Insert Provider Company Type] company, headquartered at [Insert Provider Company Address], with unique identifier in the national business registry number [Insert Provider Tax ID].
+Represented by [Insert Name of Provider Representative].
+Hereinafter referred to as the Provider.
+From the other party.
+
+Article 1: Subject of the Subcontract
+This contract aims to define the conditions under which the Provider performs the following services: [Insert Description of Services].
+Article 2: Provider’s Obligations
+The Provider is responsible for executing the assigned services, ensuring their monitoring and follow-up. The Provider and the Client shall hold regular (telephone) meetings to track service progress, ensuring both parties are informed of progress against the schedule and any potential issues. The Provider undertakes to communicate regarding the progress of assigned tasks and to review upcoming tasks through the following means:
+- Entering daily work hours and remaining hours for each task in the Client’s activity tracking tool.
+- Reviewing and responding to messages daily, including emails from the Client’s mailbox.
+- Reviewing incidents daily through the incident ticketing tool and providing correction timelines.
+The Provider undertakes to use the Client’s development environment in compliance with all instructions and guidelines provided. The Provider undertakes to inform and advise the Client, before or during the execution of this agreement, on any elements that may improve service performance or reduce costs. The Provider shall provide the Client with all elements, methods, and data enabling the Client to make decisions regarding required options.
+Article 3: Confidentiality
+The Provider, whether personally or on behalf of its employees, undertakes to maintain the confidentiality of information disclosed by the Client for the purposes of this contract, during and after its term. The Provider undertakes not to use such information for purposes other than those of this agreement, to restrict disclosure to personnel involved in service execution, and to obtain confidentiality commitments from them.
+Article 4: Non-Competition
+During the contract term, the Provider undertakes not to engage in any activity competing with the Client, either on its own account or for another company. This non-competition clause continues for 12 months after the contract’s termination.
+Article 5: Duration
+This contract is concluded for a period from [Insert Start Date] to [Insert End Date].
+Article 6: Pricing
+For the services provided, the Provider will receive compensation calculated based on its declared hours, verified by the Client, amounting to [Insert Compensation Amount] [Insert Currency].
+Article 7: Conditions
+The Provider undertakes to fully comply with the conditions, particularly adhering strictly to the specifications, instructions, and recommendations therein. The Provider is prohibited from modifying the conditions without the Client’s prior consent. The Client is free to make any modifications to the conditions during the contract term deemed beneficial. In such cases, the Provider must implement these modifications as soon as possible. If these modifications affect the service price, the Provider must inform the Client.
+Article 8: Subcontracting
+The Provider is prohibited, under any circumstances, from appointing subcontractors to perform any operations assigned by the Client without prior written agreement from the Client. Such authorization, if granted, does not exempt the Provider from its contractual obligations. The Provider is solely responsible, without division or discussion, for operations assigned to its subcontractors. The Provider is prohibited from transferring or assigning, in whole or in part, its rights and obligations under this contract without the Client’s prior written consent. Conversely, the Client is free to assign or transfer, in whole or in part, its rights and obligations under this contract.
+Article 9: Service Settlement
+Payment for services will be made monthly based on the hours declared by the Provider using the activity tracking tool and approved by the Client. Payments will be made within 30 days via bank transfer in [Insert Currency].
+Article 10: Dispute Resolution
+Any dispute between the parties regarding the existence, validity, interpretation, execution, or termination of this contract (or any of its clauses), if not resolved amicably, shall be subject to the jurisdiction of the competent courts in [Insert Jurisdiction Location].
+Article 11: Contract Amendment
+Any amendment to this framework contract must be in writing and signed by the representatives of both parties. Any decision made individually or in the context of a meeting report must be formalized through an amendment to be recognized.
+
+Issued in [Insert Place of Contract], on [Insert Date of Contract].
+
+Signature of the Client                                               Signature of the Provider

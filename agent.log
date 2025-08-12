@@ -1,0 +1,290 @@
+2025-08-11 12:06:07,243 - INFO - All required environment variables are set
+2025-08-11 12:06:07,245 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:06:07,290 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 12:06:07,415 - ERROR - Error connecting to ChromaDB: Collection [tunisian_labor_code] does not exists
+2025-08-11 12:06:07,416 - WARNING - Collection [tunisian_labor_code] does not exists, retrying in 2 seconds...
+2025-08-11 12:06:09,417 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:06:09,439 - ERROR - Error connecting to ChromaDB: Collection [tunisian_labor_code] does not exists
+2025-08-11 12:06:09,439 - WARNING - Collection [tunisian_labor_code] does not exists, retrying in 4 seconds...
+2025-08-11 12:06:13,440 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:06:13,469 - ERROR - Error connecting to ChromaDB: Collection [tunisian_labor_code] does not exists
+2025-08-11 12:27:49,737 - INFO - All required environment variables are set
+2025-08-11 12:27:49,738 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:27:49,768 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 12:27:49,881 - ERROR - Error connecting to ChromaDB: Collection [tunisian_labor_code] does not exists
+2025-08-11 12:27:49,881 - WARNING - Collection [tunisian_labor_code] does not exists, retrying in 2 seconds...
+2025-08-11 12:27:51,883 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:27:51,938 - ERROR - Error connecting to ChromaDB: Collection [tunisian_labor_code] does not exists
+2025-08-11 12:27:51,938 - WARNING - Collection [tunisian_labor_code] does not exists, retrying in 4 seconds...
+2025-08-11 12:27:55,940 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:27:55,969 - ERROR - Error connecting to ChromaDB: Collection [tunisian_labor_code] does not exists
+2025-08-11 12:41:04,894 - INFO - All required environment variables are set
+2025-08-11 12:41:04,894 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:41:04,926 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 12:41:05,194 - INFO - Connected to ChromaDB with 239 documents
+2025-08-11 12:41:05,194 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-11 12:41:05,197 - INFO - Use pytorch device_name: cpu
+2025-08-11 12:41:05,197 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-11 12:41:08,564 - INFO - Embedding model loaded successfully
+2025-08-11 12:41:08,565 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-11 12:41:08,597 - INFO - Found credentials in environment variables.
+2025-08-11 12:41:10,205 - INFO - Titan LLM initialized and tested successfully
+2025-08-11 12:41:10,212 - INFO - LangGraph initialized successfully
+2025-08-11 12:46:48,332 - INFO - All required environment variables are set
+2025-08-11 12:46:48,332 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:46:48,374 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 12:46:48,666 - INFO - Connected to ChromaDB with 239 documents
+2025-08-11 12:46:48,666 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-11 12:46:48,668 - INFO - Use pytorch device_name: cpu
+2025-08-11 12:46:48,668 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-11 12:46:52,607 - INFO - Embedding model loaded successfully
+2025-08-11 12:46:52,607 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-11 12:46:52,635 - INFO - Found credentials in environment variables.
+2025-08-11 12:46:54,389 - INFO - Titan LLM initialized and tested successfully
+2025-08-11 12:46:54,403 - INFO - LangGraph initialized successfully
+2025-08-11 12:48:44,837 - INFO - All required environment variables are set
+2025-08-11 12:48:44,838 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:48:44,868 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 12:48:45,204 - INFO - Connected to ChromaDB with 239 documents
+2025-08-11 12:48:45,205 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-11 12:48:45,208 - INFO - Use pytorch device_name: cpu
+2025-08-11 12:48:45,208 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-11 12:48:49,183 - INFO - Embedding model loaded successfully
+2025-08-11 12:48:49,184 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-11 12:48:49,212 - INFO - Found credentials in environment variables.
+2025-08-11 12:48:50,764 - INFO - Titan LLM initialized and tested successfully
+2025-08-11 12:48:50,776 - INFO - LangGraph initialized successfully
+2025-08-11 12:48:53,968 - INFO - Conversation saved successfully
+2025-08-11 12:49:38,640 - INFO - Conversation saved successfully
+2025-08-11 12:50:08,397 - INFO - Conversation saved successfully
+2025-08-11 12:56:54,540 - INFO - All required environment variables are set
+2025-08-11 12:56:54,540 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 12:56:54,571 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 12:56:54,889 - INFO - Connected to ChromaDB with 239 documents
+2025-08-11 12:56:54,889 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-11 12:56:54,893 - INFO - Use pytorch device_name: cpu
+2025-08-11 12:56:54,893 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-11 12:56:59,105 - INFO - Embedding model loaded successfully
+2025-08-11 12:56:59,105 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-11 12:56:59,129 - INFO - Found credentials in environment variables.
+2025-08-11 12:57:00,970 - INFO - Titan LLM initialized and tested successfully
+2025-08-11 12:57:00,984 - INFO - LangGraph initialized successfully
+2025-08-11 12:57:03,929 - INFO - Extracted placeholders: []
+2025-08-11 12:57:03,930 - INFO - Conversation saved successfully
+2025-08-11 13:00:57,620 - INFO - All required environment variables are set
+2025-08-11 13:00:57,620 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 13:00:57,655 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 13:00:57,978 - INFO - Connected to ChromaDB with 239 documents
+2025-08-11 13:00:57,978 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-11 13:00:57,982 - INFO - Use pytorch device_name: cpu
+2025-08-11 13:00:57,982 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-11 13:01:01,682 - INFO - Embedding model loaded successfully
+2025-08-11 13:01:01,682 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-11 13:01:01,713 - INFO - Found credentials in environment variables.
+2025-08-11 13:01:03,716 - INFO - Titan LLM initialized and tested successfully
+2025-08-11 13:01:03,729 - INFO - LangGraph initialized successfully
+2025-08-11 13:01:05,897 - INFO - Extracted placeholders: []
+2025-08-11 13:01:05,899 - INFO - Conversation saved successfully
+2025-08-11 13:02:42,967 - INFO - All required environment variables are set
+2025-08-11 13:02:42,967 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-11 13:02:43,005 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-11 13:02:43,313 - INFO - Connected to ChromaDB with 239 documents
+2025-08-11 13:02:43,313 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-11 13:02:43,315 - INFO - Use pytorch device_name: cpu
+2025-08-11 13:02:43,315 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-11 13:02:46,805 - INFO - Embedding model loaded successfully
+2025-08-11 13:02:46,806 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-11 13:02:46,872 - INFO - Found credentials in environment variables.
+2025-08-11 13:02:48,874 - INFO - Titan LLM initialized and tested successfully
+2025-08-11 13:02:48,880 - INFO - LangGraph initialized successfully
+2025-08-11 13:02:51,121 - INFO - Extracted placeholders: ['\u0627\u0633\u0645_\u0627\u0644\u0634\u0631\u0643\u0629', '\u0627\u0644\u0645\u0639\u0631\u0641_\u0627\u0644\u062c\u0628\u0627\u0626\u064a', '\u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0634\u0631\u0643\u0629', '\u0627\u0633\u0645_\u0627\u0644\u0645\u0645\u062b\u0644_\u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a', '\u0627\u0633\u0645_\u0627\u0644\u0645\u0648\u0638\u0641', '\u0645\u0643\u0627\u0646_\u0627\u0644\u0648\u0644\u0627\u062f\u0629', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0648\u0644\u0627\u062f\u0629', '\u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0645\u0648\u0638\u0641', '\u0631\u0642\u0645_\u0628\u0637\u0627\u0642\u0629_\u0627\u0644\u062a\u0639\u0631\u064a\u0641_\u0627\u0644\u0648\u0637\u0646\u064a\u0629', '\u062a\u0627\u0631\u064a\u062e_\u0625\u0635\u062f\u0627\u0631_\u0627\u0644\u0628\u0637\u0627\u0642\u0629', '\u0627\u0644\u0645\u0624\u0647\u0644', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0628\u062f\u0621', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0627\u0646\u062a\u0647\u0627\u0621', '\u0639\u062f\u062f_\u0623\u0634\u0647\u0631_\u0627\u0644\u062a\u062c\u0631\u0628\u0629', '\u0645\u0628\u0644\u063a_\u0627\u0644\u0631\u0627\u062a\u0628', '\u0627\u0644\u0639\u0645\u0644\u0629', '\u0645\u0643\u0627\u0646_\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0635_\u0627\u0644\u0642\u0636\u0627\u0626\u064a', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0639\u0642\u062f']
+2025-08-11 13:03:21,625 - INFO - Collected \u0627\u0633\u0645_\u0627\u0644\u0634\u0631\u0643\u0629: hh
+2025-08-11 13:03:23,692 - INFO - Collected \u0627\u0644\u0645\u0639\u0631\u0641_\u0627\u0644\u062c\u0628\u0627\u0626\u064a: vf
+2025-08-11 13:03:24,427 - INFO - Collected \u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0634\u0631\u0643\u0629: fv
+2025-08-11 13:03:25,170 - INFO - Collected \u0627\u0633\u0645_\u0627\u0644\u0645\u0645\u062b\u0644_\u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a: vf
+2025-08-11 13:03:25,914 - INFO - Collected \u0627\u0633\u0645_\u0627\u0644\u0645\u0648\u0638\u0641: sfv
+2025-08-11 13:03:26,659 - INFO - Collected \u0645\u0643\u0627\u0646_\u0627\u0644\u0648\u0644\u0627\u062f\u0629: fvs
+2025-08-11 13:03:35,158 - INFO - Collected \u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0648\u0644\u0627\u062f\u0629: 2025-07-01
+2025-08-11 13:03:37,251 - INFO - Collected \u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0645\u0648\u0638\u0641: dtd
+2025-08-11 13:03:38,472 - INFO - Collected \u0631\u0642\u0645_\u0628\u0637\u0627\u0642\u0629_\u0627\u0644\u062a\u0639\u0631\u064a\u0641_\u0627\u0644\u0648\u0637\u0646\u064a\u0629: dgd
+2025-08-11 13:03:43,847 - INFO - Collected \u062a\u0627\u0631\u064a\u062e_\u0625\u0635\u062f\u0627\u0631_\u0627\u0644\u0628\u0637\u0627\u0642\u0629: 2025-07-01
+2025-08-11 13:03:45,391 - INFO - Collected \u0627\u0644\u0645\u0624\u0647\u0644: vcbc
+2025-08-11 13:03:48,706 - INFO - Collected \u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0628\u062f\u0621: 2025-07-01
+2025-08-11 13:03:51,406 - INFO - Collected \u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0627\u0646\u062a\u0647\u0627\u0621: 2025-07-01
+2025-08-11 13:03:54,601 - INFO - Collected \u0639\u062f\u062f_\u0623\u0634\u0647\u0631_\u0627\u0644\u062a\u062c\u0631\u0628\u0629: 9
+2025-08-11 13:03:59,314 - INFO - Collected \u0645\u0628\u0644\u063a_\u0627\u0644\u0631\u0627\u062a\u0628: 15000
+2025-08-11 13:04:00,583 - INFO - Collected \u0627\u0644\u0639\u0645\u0644\u0629: xv
+2025-08-11 13:04:01,706 - INFO - Collected \u0645\u0643\u0627\u0646_\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0635_\u0627\u0644\u0642\u0636\u0627\u0626\u064a: x
+2025-08-11 13:04:07,626 - INFO - Collected \u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0639\u0642\u062f: 2025-07-01
+2025-08-11 13:04:11,905 - INFO - Conversation saved successfully
+2025-08-12 10:11:38,020 - INFO - All required environment variables are set
+2025-08-12 10:11:38,021 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 10:11:38,256 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 10:11:39,634 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 10:11:39,634 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 10:11:39,638 - INFO - Use pytorch device_name: cpu
+2025-08-12 10:11:39,639 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 10:11:43,386 - INFO - Embedding model loaded successfully
+2025-08-12 10:11:43,386 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 10:11:43,514 - INFO - Found credentials in environment variables.
+2025-08-12 10:11:45,298 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 10:11:45,303 - INFO - LangGraph initialized successfully
+2025-08-12 10:11:47,781 - INFO - Extracted placeholders: ['\u0627\u0633\u0645_\u0627\u0644\u0634\u0631\u0643\u0629', '\u0627\u0633\u0645_\u0627\u0644\u0645\u0645\u062b\u0644_\u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a', '\u0627\u0644\u0645\u0639\u0631\u0641_\u0627\u0644\u062c\u0628\u0627\u0626\u064a', '\u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0634\u0631\u0643\u0629', '\u0627\u0633\u0645_\u0627\u0644\u0645\u0648\u0638\u0641', '\u0645\u0643\u0627\u0646_\u0627\u0644\u0648\u0644\u0627\u062f\u0629', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0648\u0644\u0627\u062f\u0629', '\u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0645\u0648\u0638\u0641', '\u0631\u0642\u0645_\u0628\u0637\u0627\u0642\u0629_\u0627\u0644\u062a\u0639\u0631\u064a\u0641_\u0627\u0644\u0648\u0637\u0646\u064a\u0629', '\u062a\u0627\u0631\u064a\u062e_\u0625\u0635\u062f\u0627\u0631_\u0627\u0644\u0628\u0637\u0627\u0642\u0629', '\u0642\u0637\u0627\u0639_\u0627\u0644\u0634\u0631\u0643\u0629', '\u0627\u0644\u0645\u0624\u0647\u0644', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0628\u062f\u0621', '\u0641\u062a\u0631\u0629_\u0627\u0644\u062a\u062c\u0631\u0628\u0629', '\u0645\u0628\u0644\u063a_\u0627\u0644\u0631\u0627\u062a\u0628', '\u0627\u0644\u0639\u0645\u0644\u0629', '\u0627\u0644\u062d\u062f\u0648\u062f_\u0627\u0644\u062a\u0631\u0627\u0628\u064a\u0629', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0639\u0642\u062f']
+2025-08-12 10:53:38,027 - INFO - All required environment variables are set
+2025-08-12 10:53:38,027 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 10:53:38,477 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 10:53:39,699 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 10:53:39,699 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 10:53:39,704 - INFO - Use pytorch device_name: cpu
+2025-08-12 10:53:39,704 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 10:53:43,131 - INFO - Embedding model loaded successfully
+2025-08-12 10:53:43,131 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 10:53:43,314 - INFO - Found credentials in environment variables.
+2025-08-12 10:53:45,335 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 10:53:45,348 - INFO - LangGraph initialized successfully
+2025-08-12 10:57:25,691 - INFO - All required environment variables are set
+2025-08-12 10:57:25,691 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 10:57:25,719 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 10:57:25,911 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 10:57:25,911 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 10:57:25,913 - INFO - Use pytorch device_name: cpu
+2025-08-12 10:57:25,913 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 10:57:29,680 - INFO - Embedding model loaded successfully
+2025-08-12 10:57:29,680 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 10:57:29,707 - INFO - Found credentials in environment variables.
+2025-08-12 10:57:31,398 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 10:57:31,412 - INFO - LangGraph initialized successfully
+2025-08-12 11:03:33,781 - INFO - All required environment variables are set
+2025-08-12 11:03:33,781 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 11:03:33,839 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 11:03:34,091 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 11:03:34,091 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 11:03:34,094 - INFO - Use pytorch device_name: cpu
+2025-08-12 11:03:34,094 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 11:03:36,966 - INFO - Embedding model loaded successfully
+2025-08-12 11:03:36,967 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 11:03:37,007 - INFO - Found credentials in environment variables.
+2025-08-12 11:03:39,156 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 11:03:39,170 - INFO - LangGraph initialized successfully
+2025-08-12 11:03:46,657 - INFO - Extracted placeholders: ['Company_Name', 'Tax_ID', 'Company_Address', 'Legal_Representative_Name', 'Employee_Name', 'Birthplace', 'Birthdate', 'Employee_Address', 'National_ID_Number', 'ID_Issue_Date', 'Qualification', 'Start_Date', 'End_Date', 'Number_of_Probation_Months', 'Salary_Amount', 'Currency', 'Jurisdiction_Location', 'Contract_Date']
+2025-08-12 11:03:51,787 - INFO - Collected Company_Name: gsyfg
+2025-08-12 11:03:52,401 - INFO - Collected Tax_ID: ssg
+2025-08-12 11:03:53,079 - INFO - Collected Company_Address: sgsg
+2025-08-12 11:03:53,809 - INFO - Collected Legal_Representative_Name: sfef
+2025-08-12 11:03:54,512 - INFO - Collected Employee_Name: sf
+2025-08-12 11:03:55,821 - INFO - Collected Birthplace: sf
+2025-08-12 11:04:05,827 - INFO - Collected Birthdate: 2025-07-01
+2025-08-12 11:04:08,015 - INFO - Collected Employee_Address: sf
+2025-08-12 11:04:10,739 - INFO - Collected National_ID_Number: 14526
+2025-08-12 11:04:15,704 - INFO - Collected ID_Issue_Date: 2025-07-01
+2025-08-12 11:04:19,427 - INFO - Collected Qualification: sftfy
+2025-08-12 11:04:22,412 - INFO - Collected Start_Date: 2025-07-01
+2025-08-12 11:04:23,801 - INFO - Collected End_Date: 2025-07-01
+2025-08-12 11:04:26,346 - INFO - Collected Number_of_Probation_Months: 9
+2025-08-12 11:04:29,427 - INFO - Collected Salary_Amount: 1455
+2025-08-12 11:04:31,395 - INFO - Collected Currency: te
+2025-08-12 11:04:32,889 - INFO - Collected Jurisdiction_Location: tg
+2025-08-12 11:04:36,594 - INFO - Collected Contract_Date: 2025-07-01
+2025-08-12 11:04:39,767 - INFO - Conversation saved successfully
+2025-08-12 11:05:00,568 - INFO - All required environment variables are set
+2025-08-12 11:05:00,568 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 11:05:00,597 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 11:05:00,828 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 11:05:00,828 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 11:05:00,831 - INFO - Use pytorch device_name: cpu
+2025-08-12 11:05:00,831 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 11:05:04,177 - INFO - Embedding model loaded successfully
+2025-08-12 11:05:04,177 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 11:05:04,198 - INFO - Found credentials in environment variables.
+2025-08-12 11:05:05,831 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 11:05:05,843 - INFO - LangGraph initialized successfully
+2025-08-12 11:05:55,347 - INFO - All required environment variables are set
+2025-08-12 11:05:55,347 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 11:05:55,374 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 11:05:55,657 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 11:05:55,657 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 11:05:55,659 - INFO - Use pytorch device_name: cpu
+2025-08-12 11:05:55,659 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 11:05:58,240 - INFO - Embedding model loaded successfully
+2025-08-12 11:05:58,241 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 11:05:58,268 - INFO - Found credentials in environment variables.
+2025-08-12 11:05:59,803 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 11:05:59,809 - INFO - LangGraph initialized successfully
+2025-08-12 11:06:04,979 - INFO - Extracted placeholders: ['\u0627\u0633\u0645_\u0627\u0644\u0634\u0631\u0643\u0629', '\u0627\u0644\u0645\u0639\u0631\u0641_\u0627\u0644\u062c\u0628\u0627\u0626\u064a', '\u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0634\u0631\u0643\u0629', '\u0627\u0633\u0645_\u0627\u0644\u0645\u0645\u062b\u0644_\u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a', '\u0627\u0633\u0645_\u0627\u0644\u0645\u0648\u0638\u0641', '\u0645\u0643\u0627\u0646_\u0627\u0644\u0648\u0644\u0627\u062f\u0629', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0648\u0644\u0627\u062f\u0629', '\u0639\u0646\u0648\u0627\u0646_\u0627\u0644\u0645\u0648\u0638\u0641', '\u0631\u0642\u0645_\u0628\u0637\u0627\u0642\u0629_\u0627\u0644\u062a\u0639\u0631\u064a\u0641_\u0627\u0644\u0648\u0637\u0646\u064a\u0629', '\u062a\u0627\u0631\u064a\u062e_\u0625\u0635\u062f\u0627\u0631_\u0627\u0644\u0628\u0637\u0627\u0642\u0629', '\u0627\u0644\u0645\u0624\u0647\u0644', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0628\u062f\u0621', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0627\u0646\u062a\u0647\u0627\u0621', '\u0639\u062f\u062f_\u0623\u0634\u0647\u0631_\u0627\u0644\u062a\u062c\u0631\u0628\u0629', '\u0645\u0628\u0644\u063a_\u0627\u0644\u0631\u0627\u062a\u0628', '\u0627\u0644\u0639\u0645\u0644\u0629', '\u0645\u0643\u0627\u0646_\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0635_\u0627\u0644\u0642\u0636\u0627\u0626\u064a', '\u062a\u0627\u0631\u064a\u062e_\u0627\u0644\u0639\u0642\u062f']
+2025-08-12 11:06:26,196 - INFO - All required environment variables are set
+2025-08-12 11:06:26,196 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 11:06:26,227 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 11:06:26,442 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 11:06:26,443 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 11:06:26,446 - INFO - Use pytorch device_name: cpu
+2025-08-12 11:06:26,446 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 11:06:29,321 - INFO - Embedding model loaded successfully
+2025-08-12 11:06:29,321 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 11:06:29,353 - INFO - Found credentials in environment variables.
+2025-08-12 11:06:30,922 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 11:06:30,936 - INFO - LangGraph initialized successfully
+2025-08-12 11:06:59,925 - INFO - Extracted placeholders: ['Nom_de_la_Société', 'Identifiant_Fiscal', 'Adresse_de_la_Société', 'Nom_du_Représentant_Légal', "Nom_de_l'Employé", 'Lieu_de_Naissance', 'Date_de_Naissance', "Adresse_de_l'Employé", "Numéro_de_Carte_d'Identité_Nationale", 'Date_de_Délivrance_de_la_Carte', 'Qualification', 'Date_de_Début', 'Date_de_Fin', "Nombre_de_Mois_d'Essai", 'Montant_du_Salaire', 'Devise', 'Lieu_de_Juridiction', 'Date_du_Contrat']
+2025-08-12 11:07:06,050 - INFO - Collected Nom_de_la_Société: asma47
+2025-08-12 11:07:07,290 - INFO - Collected Identifiant_Fiscal: sfs
+2025-08-12 11:07:08,214 - INFO - Collected Adresse_de_la_Société: f
+2025-08-12 11:07:08,902 - INFO - Collected Nom_du_Représentant_Légal: sf
+2025-08-12 11:07:09,694 - INFO - Collected Nom_de_l'Employé: ef
+2025-08-12 11:07:10,640 - INFO - Collected Lieu_de_Naissance: sfrs
+2025-08-12 11:07:17,532 - INFO - Collected Date_de_Naissance: 2025-07-01
+2025-08-12 11:07:19,045 - INFO - Collected Adresse_de_l'Employé: qer
+2025-08-12 11:07:22,212 - INFO - Collected Numéro_de_Carte_d'Identité_Nationale: 14589
+2025-08-12 11:07:27,392 - INFO - Collected Date_de_Délivrance_de_la_Carte: 2025-07-01
+2025-08-12 11:07:29,086 - INFO - Collected Qualification: sfsf
+2025-08-12 11:07:32,562 - INFO - Collected Date_de_Début: 2025-07-01
+2025-08-12 11:07:36,275 - INFO - Collected Date_de_Fin: 2025-07-01
+2025-08-12 11:07:38,200 - INFO - Collected Nombre_de_Mois_d'Essai: 9
+2025-08-12 11:07:41,802 - INFO - Collected Montant_du_Salaire: 2000
+2025-08-12 11:07:49,822 - INFO - Collected Devise: cdsef
+2025-08-12 11:07:51,790 - INFO - Collected Lieu_de_Juridiction: fqe
+2025-08-12 11:07:56,109 - INFO - Collected Date_du_Contrat: 2025-07-01
+2025-08-12 11:08:00,197 - INFO - Conversation saved successfully
+2025-08-12 11:17:08,697 - INFO - All required environment variables are set
+2025-08-12 11:17:08,698 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 11:17:08,730 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 11:17:09,054 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 11:17:09,054 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 11:17:09,056 - INFO - Use pytorch device_name: cpu
+2025-08-12 11:17:09,056 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 11:17:11,971 - INFO - Embedding model loaded successfully
+2025-08-12 11:17:11,971 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 11:17:12,002 - INFO - Found credentials in environment variables.
+2025-08-12 11:17:13,575 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 11:17:13,587 - INFO - LangGraph initialized successfully
+2025-08-12 11:18:23,920 - INFO - All required environment variables are set
+2025-08-12 11:18:23,920 - INFO - Connecting to ChromaDB at: ./chroma_db
+2025-08-12 11:18:23,950 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-12 11:18:24,217 - INFO - Connected to ChromaDB with 239 documents
+2025-08-12 11:18:24,218 - INFO - Loading embedding model: all-MiniLM-L6-v2
+2025-08-12 11:18:24,222 - INFO - Use pytorch device_name: cpu
+2025-08-12 11:18:24,222 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-12 11:18:27,212 - INFO - Embedding model loaded successfully
+2025-08-12 11:18:27,212 - INFO - Initializing Titan LLM: amazon.titan-text-lite-v1 in eu-central-1
+2025-08-12 11:18:27,245 - INFO - Found credentials in environment variables.
+2025-08-12 11:18:28,837 - INFO - Titan LLM initialized and tested successfully
+2025-08-12 11:18:28,850 - INFO - LangGraph initialized successfully
+2025-08-12 11:18:43,265 - INFO - Extracted placeholders: ['Nom_de_la_Société', 'Identifiant_Fiscal', 'Adresse_de_la_Société', 'Nom_du_Représentant_Légal', "Nom_de_l'Employé", 'Lieu_de_Naissance', 'Date_de_Naissance', "Adresse_de_l'Employé", "Numéro_de_Carte_d'Identité_Nationale", 'Date_de_Délivrance_de_la_Carte', 'Qualification', 'Date_de_Début', 'Date_de_Fin', "Nombre_de_Mois_d'Essai", 'Montant_du_Salaire', 'Devise', 'Lieu_de_Juridiction', 'Date_du_Contrat']
+2025-08-12 11:18:47,670 - INFO - Collected Nom_de_la_Société: gd
+2025-08-12 11:18:48,901 - INFO - Collected Identifiant_Fiscal: rx
+2025-08-12 11:18:49,707 - INFO - Collected Adresse_de_la_Société: gh
+2025-08-12 11:18:50,526 - INFO - Collected Nom_du_Représentant_Légal: vghv
+2025-08-12 11:18:51,313 - INFO - Collected Nom_de_l'Employé: vhjv
+2025-08-12 11:18:52,066 - INFO - Collected Lieu_de_Naissance: vghv
+2025-08-12 11:18:58,421 - INFO - Collected Date_de_Naissance: 2025-07-01
+2025-08-12 11:19:00,087 - INFO - Collected Adresse_de_l'Employé: vg
+2025-08-12 11:19:02,226 - INFO - Collected Numéro_de_Carte_d'Identité_Nationale: 1458
+2025-08-12 11:19:05,467 - INFO - Collected Date_de_Délivrance_de_la_Carte: 2025-07-01
+2025-08-12 11:19:07,356 - INFO - Collected Qualification: vhgv
+2025-08-12 11:19:10,033 - INFO - Collected Date_de_Début: 2025-07-01
+2025-08-12 11:19:11,768 - INFO - Collected Date_de_Fin: 2025-07-01
+2025-08-12 11:19:13,388 - INFO - Collected Nombre_de_Mois_d'Essai: 9
+2025-08-12 11:19:15,531 - INFO - Collected Montant_du_Salaire: 1400
+2025-08-12 11:19:17,237 - INFO - Collected Devise: vhgv
+2025-08-12 11:19:18,596 - INFO - Collected Lieu_de_Juridiction: v
+2025-08-12 11:19:22,198 - INFO - Collected Date_du_Contrat: 2025-07-01
+2025-08-12 11:19:28,665 - INFO - Conversation saved successfully
+2025-08-12 11:19:52,168 - INFO - Conversation saved successfully

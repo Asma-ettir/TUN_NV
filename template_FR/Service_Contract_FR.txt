@@ -1,0 +1,41 @@
+Contrat de Prestation de Services
+Entre les soussignés :
+La société [Insérer Nom de la Société Cliente], une société de type [Insérer Type de Société Cliente], ayant son siège social à [Insérer Adresse de la Société Cliente], immatriculée au registre national des entreprises sous le numéro [Insérer Numéro d’Identification Fiscale Client].
+Représentée par [Insérer Nom du Représentant Client].
+Ci-après dénommée le Client.
+Et
+La société [Insérer Nom de la Société Fournisseur], une société de type [Insérer Type de Société Fournisseur], ayant son siège social à [Insérer Adresse de la Société Fournisseur], immatriculée au registre national des entreprises sous le numéro [Insérer Numéro d’Identification Fiscale Fournisseur].
+Représentée par [Insérer Nom du Représentant Fournisseur].
+Ci-après dénommée le Fournisseur.
+D’autre part.
+
+Article 1 : Objet du Contrat de Sous-Traitance
+Ce contrat vise à définir les conditions dans lesquelles le Fournisseur fournit les services suivants : [Insérer Description des Services].
+Article 2 : Obligations du Fournisseur
+Le Fournisseur est responsable de l’exécution des services confiés, en assurant leur suivi et leur supervision. Le Fournisseur et le Client tiendront des réunions régulières (téléphoniques) pour suivre l’avancement des services, afin que chaque partie soit informée de la progression par rapport au calendrier et des éventuels problèmes rencontrés. Le Fournisseur s’engage à communiquer sur l’avancement des tâches assignées et à examiner les tâches à venir par les moyens suivants :
+- Saisie quotidienne des heures de travail et des heures restantes pour chaque tâche dans l’outil de suivi des activités du Client.
+- Consultation et réponse quotidienne aux messages, y compris les courriels de la boîte de messagerie du Client.
+- Consultation quotidienne des incidents via l’outil de gestion des tickets d’incidents et fourniture de délais de correction.
+Le Fournisseur s’engage à utiliser l’environnement de développement du Client en conformité avec toutes les instructions et directives fournies. Le Fournisseur s’engage à informer et conseiller le Client, avant ou pendant l’exécution de cet accord, sur tout élément susceptible d’améliorer la performance des services ou de réduire leurs coûts. Le Fournisseur fournira au Client tous les éléments, méthodes et données permettant au Client de prendre des décisions concernant les options requises.
+Article 3 : Confidentialité
+Le Fournisseur, que ce soit en son nom propre ou au nom de ses employés, s’engage à maintenir la confidentialité des informations divulguées par le Client dans le cadre de ce contrat, pendant et après sa durée. Le Fournisseur s’engage à ne pas utiliser ces informations à d’autres fins que celles de cet accord, à restreindre leur divulgation aux personnes impliquées dans l’exécution des services et à obtenir des engagements de confidentialité de leur part.
+Article 4 : Non-Concurrence
+Pendant la durée du contrat, le Fournisseur s’engage à ne pas exercer d’activité concurrente avec le Client, que ce soit pour son propre compte ou pour celui d’une autre société. Cette clause de non-concurrence se prolonge pendant 12 mois après la fin du contrat.
+Article 5 : Durée
+Ce contrat est conclu pour une période allant du [Insérer Date de Début] au [Insérer Date de Fin].
+Article 6 : Tarification
+Pour les services fournis, le Fournisseur recevra une rémunération calculée sur la base des heures déclarées, vérifiées par le Client, d’un montant de [Insérer Montant de la Rémunération] [Insérer Devise].
+Article 7 : Conditions
+Le Fournisseur s’engage à respecter pleinement les conditions, en particulier en adhérant strictement aux spécifications, instructions et recommandations qui y sont mentionnées. Le Fournisseur est interdit de modifier les conditions sans l’accord préalable du Client. Le Client est libre d’apporter toute modification aux conditions pendant la durée du contrat qu’il juge bénéfique. Dans ce cas, le Fournisseur doit appliquer ces modifications dans les plus brefs délais. Si ces modifications affectent le prix du service, le Fournisseur doit en informer le Client.
+Article 8 : Sous-Traitance
+Le Fournisseur est interdit, sous quelque circonstance que ce soit, de confier à des sous-traitants l’exécution de toute opération assignée par le Client sans un accord écrit préalable du Client. Une telle autorisation, si accordée, n’exempte pas le Fournisseur de ses obligations contractuelles. Le Fournisseur est seul responsable, sans division ni discussion, des opérations confiées à ses sous-traitants. Le Fournisseur est interdit de céder ou transférer, en tout ou en partie, ses droits et obligations découlant de ce contrat sans l’accord écrit préalable du Client. En revanche, le Client est libre de céder ou transférer, en tout ou en partie, ses droits et obligations en vertu de ce contrat.
+Article 9 : Règlement des Services
+Le paiement des services sera effectué mensuellement sur la base des heures déclarées par le Fournisseur via l’outil de suivi des activités et approuvées par le Client. Les paiements seront effectués dans un délai de 30 jours par virement bancaire dans la devise [Insérer Devise].
+Article 10 : Résolution des Litiges
+Tout différend entre les parties concernant l’existence, la validité, l’interprétation, l’exécution ou la résiliation de ce contrat (ou de l’une de ses clauses), s’il ne peut être résolu à l’amiable, sera soumis à la compétence des tribunaux compétents de [Insérer Lieu de Juridiction].
+Article 11 : Modification du Contrat
+Toute modification de ce contrat-cadre doit faire l’objet d’un amendement écrit signé par les représentants des deux parties. Toute décision prise individuellement ou dans le cadre d’un rapport de réunion doit être formalisée par un amendement pour être reconnue.
+
+Établi à [Insérer Lieu du Contrat], le [Insérer Date du Contrat].
+
+Signature du Client                                               Signature du Fournisseur
