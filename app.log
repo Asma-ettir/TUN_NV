@@ -1,0 +1,295 @@
+2025-08-15 10:32:05,295 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 10:32:05,969 - INFO - Use pytorch device_name: cpu
+2025-08-15 10:32:05,969 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 10:32:09,175 - INFO - Found credentials in environment variables.
+2025-08-15 10:36:46,092 - INFO - Use pytorch device_name: cpu
+2025-08-15 10:36:46,093 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 10:36:48,723 - INFO - Found credentials in environment variables.
+2025-08-15 10:40:35,555 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 10:40:35,639 - INFO - Use pytorch device_name: cpu
+2025-08-15 10:40:35,639 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 10:40:38,818 - INFO - Found credentials in environment variables.
+2025-08-15 10:44:39,421 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 10:44:39,565 - INFO - Use pytorch device_name: cpu
+2025-08-15 10:44:39,565 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 10:44:42,562 - INFO - Found credentials in environment variables.
+2025-08-15 10:59:02,414 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 10:59:02,511 - INFO - Use pytorch device_name: cpu
+2025-08-15 10:59:02,511 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 10:59:05,302 - INFO - Found credentials in environment variables.
+2025-08-15 11:03:39,795 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 11:03:39,959 - INFO - Use pytorch device_name: cpu
+2025-08-15 11:03:39,959 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 11:03:42,757 - INFO - Found credentials in environment variables.
+2025-08-15 11:04:04,544 - INFO - User asma logged in with language \u0627\u0644\u0639\u0631\u0628\u064a\u0629
+2025-08-15 11:15:21,818 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 11:15:21,894 - INFO - Use pytorch device_name: cpu
+2025-08-15 11:15:21,894 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 11:15:24,768 - INFO - Found credentials in environment variables.
+2025-08-15 11:15:37,899 - INFO - User asma logged in with language \u0627\u0644\u0639\u0631\u0628\u064a\u0629
+2025-08-15 11:22:05,003 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 11:22:05,175 - INFO - Use pytorch device_name: cpu
+2025-08-15 11:22:05,175 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 11:22:08,559 - INFO - Found credentials in environment variables.
+2025-08-15 11:22:25,725 - INFO - User asma logged in with language \u0627\u0644\u0639\u0631\u0628\u064a\u0629
+2025-08-15 11:36:16,301 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 11:36:16,622 - INFO - Use pytorch device_name: cpu
+2025-08-15 11:36:16,622 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 11:36:19,762 - INFO - Found credentials in environment variables.
+2025-08-15 11:36:38,485 - INFO - User asma logged in with language English
+2025-08-15 11:39:35,110 - WARNING - Failed login attempt for username: mayar
+2025-08-15 11:40:00,624 - INFO - User asma logged in with language English
+2025-08-15 12:08:39,037 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-15 12:08:39,328 - INFO - Use pytorch device_name: cpu
+2025-08-15 12:08:39,328 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-15 12:08:45,504 - INFO - Found credentials in environment variables.
+2025-08-15 12:08:58,534 - INFO - User asma logged in with language English
+2025-08-18 13:49:41,842 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 13:49:41,843 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 13:49:41,843 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 13:49:41,844 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 13:49:42,205 - WARNING - Could not connect to tenant default_tenant. Are you sure it exists?, retrying in 2 seconds...
+2025-08-18 13:49:42,265 - WARNING - Could not connect to tenant default_tenant. Are you sure it exists?, retrying in 2 seconds...
+2025-08-18 13:49:42,454 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:42,455 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:42,459 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:42,459 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:42,463 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:42,463 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:42,468 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:42,468 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:44,397 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:44,397 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:44,416 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:44,416 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:47,665 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:49:47,725 - INFO - Found credentials in environment variables.
+2025-08-18 13:49:47,888 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:49:48,072 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:49:49,236 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:49:49,240 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:49:49,681 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:49,681 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:49,897 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:49,897 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:50,084 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:50,084 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:51,252 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:51,252 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:51,256 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:51,256 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:53,173 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:49:53,359 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:49:53,422 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:49:54,728 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:49:54,820 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:49:57,184 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:57,184 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:57,379 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:57,380 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:57,444 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:57,444 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:58,749 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:58,749 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:49:58,828 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:49:58,828 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:50:00,219 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:50:00,968 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:50:01,425 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:50:02,710 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:50:02,916 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:50:44,496 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 13:50:44,496 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 13:50:44,496 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 13:50:44,498 - WARNING - Could not connect to tenant default_tenant. Are you sure it exists?, retrying in 2 seconds...
+2025-08-18 13:50:44,499 - WARNING - Could not connect to tenant default_tenant. Are you sure it exists?, retrying in 2 seconds...
+2025-08-18 13:50:44,500 - WARNING - Could not connect to tenant default_tenant. Are you sure it exists?, retrying in 2 seconds...
+2025-08-18 13:50:44,682 - WARNING - Could not connect to tenant default_tenant. Are you sure it exists?, retrying in 2 seconds...
+2025-08-18 13:50:44,733 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:50:44,733 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:50:45,454 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:45,455 - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-18 13:50:46,522 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:46,523 - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-18 13:50:46,755 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:50:46,756 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:50:46,767 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:50:46,767 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:50:46,783 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:50:46,784 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:50:46,788 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:50:46,789 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:50:46,949 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:46,949 - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-18 13:50:46,980 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:46,980 - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-18 13:50:46,987 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:46,988 - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-18 13:50:46,993 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:46,994 - WARNING - Retrying in 1s [Retry 1/5].
+2025-08-18 13:50:48,015 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:48,016 - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-18 13:50:48,046 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:48,047 - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-18 13:50:48,055 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:48,055 - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-18 13:50:48,057 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:48,058 - WARNING - Retrying in 2s [Retry 2/5].
+2025-08-18 13:50:48,587 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:48,587 - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-18 13:50:50,082 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:50,082 - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-18 13:50:50,112 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:50,113 - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-18 13:50:50,124 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:50,125 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:50,125 - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-18 13:50:50,126 - WARNING - Retrying in 4s [Retry 3/5].
+2025-08-18 13:50:52,652 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:52,653 - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-18 13:50:54,150 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:54,151 - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-18 13:50:54,180 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:54,181 - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-18 13:50:54,195 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:54,197 - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-18 13:50:54,202 - WARNING - HTTP Error 429 thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2025-08-18 13:50:54,203 - WARNING - Retrying in 8s [Retry 4/5].
+2025-08-18 13:51:04,465 - INFO - Found credentials in environment variables.
+2025-08-18 13:51:06,465 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:51:07,069 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:51:07,316 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:51:07,401 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 2 seconds...
+2025-08-18 13:51:08,480 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:08,482 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:09,084 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:09,084 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:09,332 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:09,332 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:09,421 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:09,422 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:12,201 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:51:13,107 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:51:13,351 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:51:13,360 - WARNING - Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device., retrying in 4 seconds...
+2025-08-18 13:51:16,219 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:16,219 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:17,125 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:17,127 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:17,392 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:17,393 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:17,397 - INFO - Use pytorch device_name: cpu
+2025-08-18 13:51:17,398 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 13:51:19,576 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:51:21,612 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:51:21,875 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 13:51:22,395 - ERROR - Initialization failed: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.
+2025-08-18 14:00:45,022 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:00:45,319 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:00:45,319 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:00:48,573 - INFO - Found credentials in environment variables.
+2025-08-18 14:01:07,799 - INFO - User asma logged in with language English
+2025-08-18 14:02:10,295 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:02:10,564 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:02:10,566 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:02:14,142 - INFO - Found credentials in environment variables.
+2025-08-18 14:02:30,054 - INFO - User asma logged in with language English
+2025-08-18 14:11:05,077 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:11:06,735 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:11:06,735 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:11:10,743 - INFO - Found credentials in environment variables.
+2025-08-18 14:20:28,816 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:20:29,123 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:20:29,123 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:20:33,262 - INFO - Found credentials in environment variables.
+2025-08-18 14:21:40,952 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:21:40,952 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:21:44,598 - INFO - Found credentials in environment variables.
+2025-08-18 14:30:01,694 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:30:01,923 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:30:01,923 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:30:05,470 - INFO - Found credentials in environment variables.
+2025-08-18 14:36:47,704 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:36:47,920 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:36:47,920 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:36:51,664 - INFO - Found credentials in environment variables.
+2025-08-18 14:43:11,898 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:43:12,101 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:43:12,101 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:43:15,520 - INFO - Found credentials in environment variables.
+2025-08-18 14:47:22,069 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:47:22,070 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:47:25,418 - INFO - Found credentials in environment variables.
+2025-08-18 14:49:07,902 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:49:07,904 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:49:11,891 - INFO - Found credentials in environment variables.
+2025-08-18 14:51:59,876 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-18 14:52:00,279 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:52:00,279 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:52:04,271 - INFO - Found credentials in environment variables.
+2025-08-18 14:52:24,357 - ERROR - Failed to send reset email: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 5b1f17b1804b1-45a1c748a9esm173892085e9.19 - gsmtp')
+2025-08-18 14:53:17,181 - INFO - Use pytorch device_name: cpu
+2025-08-18 14:53:17,181 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 14:53:20,639 - INFO - Found credentials in environment variables.
+2025-08-18 15:00:36,856 - INFO - Use pytorch device_name: cpu
+2025-08-18 15:00:36,856 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 15:00:40,409 - INFO - Found credentials in environment variables.
+2025-08-18 15:16:28,446 - INFO - Use pytorch device_name: cpu
+2025-08-18 15:16:28,447 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 15:16:32,566 - INFO - Found credentials in environment variables.
+2025-08-18 15:44:33,794 - INFO - Use pytorch device_name: cpu
+2025-08-18 15:44:33,794 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-18 15:44:37,736 - INFO - Found credentials in environment variables.
+2025-08-19 09:13:20,932 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 09:13:22,187 - INFO - Use pytorch device_name: cpu
+2025-08-19 09:13:22,187 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 09:13:27,131 - INFO - Found credentials in environment variables.
+2025-08-19 09:18:13,377 - INFO - Use pytorch device_name: cpu
+2025-08-19 09:18:13,377 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 09:18:16,501 - INFO - Found credentials in environment variables.
+2025-08-19 09:18:23,791 - INFO - Use pytorch device_name: cpu
+2025-08-19 09:18:23,791 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 09:18:26,720 - INFO - Found credentials in environment variables.
+2025-08-19 09:18:54,972 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 09:18:55,183 - INFO - Use pytorch device_name: cpu
+2025-08-19 09:18:55,183 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 09:18:58,595 - INFO - Found credentials in environment variables.
+2025-08-19 10:48:36,799 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 10:48:37,877 - INFO - Use pytorch device_name: cpu
+2025-08-19 10:48:37,878 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 10:49:09,340 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 10:49:09,570 - INFO - Use pytorch device_name: cpu
+2025-08-19 10:49:09,570 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 10:49:12,643 - INFO - Found credentials in environment variables.
+2025-08-19 10:58:33,813 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 10:58:33,963 - INFO - Use pytorch device_name: cpu
+2025-08-19 10:58:33,963 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 10:58:36,750 - INFO - Found credentials in environment variables.
+2025-08-19 11:09:51,141 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:09:51,354 - INFO - Use pytorch device_name: cpu
+2025-08-19 11:09:51,354 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 11:09:54,248 - INFO - Found credentials in environment variables.
+2025-08-19 11:13:36,723 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:13:36,945 - INFO - Use pytorch device_name: cpu
+2025-08-19 11:13:36,946 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 11:13:39,637 - INFO - Found credentials in environment variables.
+2025-08-19 11:25:25,963 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:25:26,116 - INFO - Use pytorch device_name: cpu
+2025-08-19 11:25:26,116 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 11:25:28,966 - INFO - Found credentials in environment variables.
+2025-08-19 11:32:56,337 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:32:56,433 - INFO - Use pytorch device_name: cpu
+2025-08-19 11:32:56,433 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 11:32:59,684 - INFO - Found credentials in environment variables.
+2025-08-19 11:37:39,613 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:37:39,761 - INFO - Use pytorch device_name: cpu
+2025-08-19 11:37:39,761 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 11:37:42,720 - INFO - Found credentials in environment variables.
+2025-08-19 11:39:24,798 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:39:24,955 - INFO - Use pytorch device_name: cpu
+2025-08-19 11:39:24,956 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 11:39:27,771 - INFO - Found credentials in environment variables.
+2025-08-19 11:41:25,050 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-19 11:41:25,238 - INFO - Use pytorch device_name: cpu
+2025-08-19 11:41:25,238 - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-19 11:41:28,525 - INFO - Found credentials in environment variables.

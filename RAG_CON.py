@@ -4,17 +4,37 @@ import logging
 import uuid
 import re
 from datetime import datetime
+from typing import Dict, Optional, List, Tuple
+from retry import retry
+
+# ReportLab
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import inch
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
-from reportlab.lib.enums import TA_LEFT, TA_CENTER
+from reportlab.lib.enums import TA_LEFT, TA_CENTER, TA_RIGHT
 from reportlab.lib import colors
-from typing import Dict, Optional, List, Tuple
-from retry import retry
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+
+# Bidi/reshaping
+import arabic_reshaper
+from bidi.algorithm import get_display
+
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+
+pdfmetrics.registerFont(TTFont('Amiri', 'TUN_NV/fonts/Amiri-1.003/Amiri-1.003/Amiri-Regular.ttf'))
+pdfmetrics.registerFont(TTFont('Amiri-Bold', 'TUN_NV/fonts/Amiri-1.003/Amiri-1.003/Amiri-Bold.ttf'))
+
+
 
 # === Setup Logging ===
-logging.basicConfig(filename="contract_generator.log", level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
+logging.basicConfig(
+    filename="contract_generator.log",
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+)
 
 # === Language and Contract Types Mapping ===
 LANGUAGES = {
@@ -56,6 +76,133 @@ CONTRACT_TYPES = {
     }
 }
 
+# ---------------------------
+# Fonts (centralized)
+# ---------------------------
+
+AMIRI_DIR = os.path.join("TUN_NV", "fonts")  # adjust if needed
+
+def register_amiri_family():
+    """
+    Register the Amiri font family and map regular/bold/italic so ReportLab
+    can resolve style names. Uses a single logical family name 'Amiri'.
+    """
+    try:
+        reg = os.path.join(AMIRI_DIR, "Amiri-Regular.ttf")
+        bold = os.path.join(AMIRI_DIR, "Amiri-Bold.ttf")
+        ital = os.path.join(AMIRI_DIR, "Amiri-Slanted.ttf")        # Amiri uses 'Slanted'
+        boldital = os.path.join(AMIRI_DIR, "Amiri-BoldSlanted.ttf")
+
+        if not all(os.path.exists(p) for p in [reg, bold, ital, boldital]):
+            logging.warning("Some Amiri font files are missing in TUN_NV/fonts. Falling back to available ones.")
+
+        if os.path.exists(reg):
+            pdfmetrics.registerFont(TTFont("Amiri", reg))  # <<< CHANGED (single name everywhere)
+        if os.path.exists(bold):
+            pdfmetrics.registerFont(TTFont("Amiri-Bold", bold))
+        if os.path.exists(ital):
+            pdfmetrics.registerFont(TTFont("Amiri-Italic", ital))
+        if os.path.exists(boldital):
+            pdfmetrics.registerFont(TTFont("Amiri-BoldItalic", boldital))
+
+        # Map the family so ReportLab can pick bold/italic automatically
+        pdfmetrics.registerFontFamily(
+            "Amiri",
+            normal="Amiri",
+            bold="Amiri-Bold" if "Amiri-Bold" in pdfmetrics.getRegisteredFontNames() else "Amiri",
+            italic="Amiri-Italic" if "Amiri-Italic" in pdfmetrics.getRegisteredFontNames() else "Amiri",
+            boldItalic="Amiri-BoldItalic" if "Amiri-BoldItalic" in pdfmetrics.getRegisteredFontNames() else "Amiri"
+        )
+
+        logging.info("Amiri font family registered.")
+    except Exception as e:
+        logging.error(f"Failed to register Amiri fonts: {e}")
+
+def arabic_styles():
+    """Create paragraph styles for Arabic with the Amiri family."""
+    styles = getSampleStyleSheet()
+
+    arabic_heading = ParagraphStyle(
+        'ArabicHeading',
+        parent=styles['Heading1'],
+        fontName='Amiri',                 # <<< CHANGED (use Amiri)
+        fontSize=16,
+        alignment=TA_RIGHT,
+        spaceAfter=12,
+        spaceBefore=12,
+        rightIndent=0,
+        leftIndent=0,
+        leading=20
+    )
+
+    arabic_body = ParagraphStyle(
+        'ArabicBody',
+        parent=styles['Normal'],
+        fontName='Amiri',                 # <<< CHANGED
+        fontSize=12,
+        alignment=TA_RIGHT,
+        spaceAfter=6,
+        spaceBefore=6,
+        rightIndent=0,
+        leftIndent=0,
+        leading=18
+    )
+
+    english_body = ParagraphStyle(
+        'EnglishBody',
+        parent=styles['Normal'],
+        fontName='Helvetica',
+        fontSize=11,
+        alignment=TA_LEFT,
+        spaceAfter=6,
+        spaceBefore=6
+    )
+
+    title_style = ParagraphStyle(
+        'TitleStyle',
+        parent=styles['Title'],
+        fontName='Amiri',
+        fontSize=18,
+        alignment=TA_CENTER,
+        spaceAfter=12
+    )
+
+    list_style = ParagraphStyle(
+        'ListStyle',
+        parent=styles['BodyText'],
+        fontName='Amiri',
+        fontSize=12,
+        alignment=TA_RIGHT,
+        leftIndent=20,
+        firstLineIndent=-10,
+        spaceAfter=4,
+        leading=18
+    )
+
+    return {
+        'arabic_heading': arabic_heading,
+        'arabic_body': arabic_body,
+        'english_body': english_body,
+        'title_style': title_style,
+        'list_style': list_style
+    }
+
+# ---------------------------
+# Arabic shaping
+# ---------------------------
+
+RESHAPER = arabic_reshaper.ArabicReshaper(configuration={
+    'use_unshaped_instead_of_isolated': True
+})
+
+def shape_arabic(text: str) -> str:
+    if not text:
+        return ""
+    has_ar = any('\u0600' <= c <= '\u06FF' for c in text)
+    if not has_ar:
+        return text
+    return get_display(RESHAPER.reshape(text))
+
 # === Read and Parse Template ===
 def read_template(template_path: str, language: str) -> Tuple[str, List[str]]:
     try:
@@ -70,12 +217,11 @@ def read_template(template_path: str, language: str) -> Tuple[str, List[str]]:
             return "", []
         with open(template_path, "r", encoding="utf-8") as f:
             template = f.read()
-        # Extract placeholders based on language
+
         placeholder_prefix = LANGUAGES[language]["placeholder_prefix"]
         placeholders = re.findall(rf'\[{placeholder_prefix} ([^\]]+)\]', template)
-        # Convert to field names (e.g., "اسم الشركة" -> "اسم_الشركة")
         fields = [p.replace(" ", "_") for p in placeholders]
-        # Remove duplicates while preserving order
+
         seen = set()
         unique_fields = [f for f in fields if not (f in seen or seen.add(f))]
         logging.info(f"Extracted placeholders from {template_path}: {unique_fields}")
@@ -132,19 +278,14 @@ def generate_contract_ref() -> str:
     timestamp = datetime.now().strftime("%Y%m%d%H%M%S")
     return f"CON-{timestamp}-{uuid.uuid4().hex[:8]}"
 
-# === Escape Special Characters for PDF ===
+# === Escape Special Characters for Paragraph XML ===
 def escape_pdf_text(text: str) -> str:
-    special_chars = {
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        "(": "\\(",
-        ")": "\\)",
-        "\\": "\\\\"
-    }
-    for char, escaped in special_chars.items():
-        text = text.replace(char, escaped)
-    return text
+    # <<< CHANGED: only escape XML special chars; parentheses/backslashes break text unnecessarily
+    return (
+        text.replace("&", "&amp;")
+            .replace("<", "&lt;")
+            .replace(">", "&gt;")
+    )
 
 # === Fill Template with Details ===
 def fill_template(template: str, details: Dict) -> str:
@@ -159,244 +300,156 @@ def fill_template(template: str, details: Dict) -> str:
         filled_template = filled_template.replace(placeholder, value)
     return filled_template
 
-# === Parse Template into PDF Flowables ===
-def parse_template_to_flowables(filled_template: str, contract_ref: str, language: str) -> List:
-    styles = getSampleStyleSheet()
-    title_style = ParagraphStyle(
-        name="TitleStyle",
-        parent=styles["Title"],
-        fontSize=16,
-        alignment=TA_CENTER,
-        spaceAfter=12
-    )
-    heading_style = ParagraphStyle(
-        name="HeadingStyle",
-        parent=styles["Heading2"],
-        fontSize=12,
-        spaceBefore=12,
-        spaceAfter=6
-    )
-    body_style = ParagraphStyle(
-        name="BodyStyle",
-        parent=styles["BodyText"],
-        fontSize=10,
-        leading=12,
-        spaceAfter=6
-    )
-    list_style = ParagraphStyle(
-        name="ListStyle",
-        parent=styles["BodyText"],
-        fontSize=10,
-        leading=12,
-        leftIndent=20,
-        firstLineIndent=-10,
-        spaceAfter=4
-    )
+# === Parse Template into Flowables (Arabic-aware) ===
+def parse_template_to_flowables(template_content: str, contract_ref: str, language: str) -> List:
+    register_amiri_family()  # <<< CHANGED: register once here
+    st = arabic_styles()
 
-    content = []
-    lines = filled_template.split("\n")
-    in_table = False
-    table_data = []
+    flowables = []
+    lines = template_content.split("\n")
 
-    # Define title patterns based on language
-    title_patterns = {
-        "Arabic": [
-            "عقد شغل محدد المدة", "عقد شغل غير محدد المدة", "عقد عمل حر",
-            "عقد كراء محل تجاري", "اتفاقية سرية وعدم إفصاح", "عقد كراء محل سكنى",
-            "عقد إسداء خدمات", "عقد وعد بيع أصل تجاري"
-        ],
-        "English": [
-            "Fixed-Term Employment Contract", "Indefinite-Term Employment Contract",
-            "Freelance Work Contract", "Commercial Lease Contract",
-            "Non-Disclosure Agreement", "Residential Lease Contract",
-            "Service Contract", "Promise to Sell Commercial Asset Contract"
-        ],
-        "French": [
-            "Contrat d'Emploi à Durée Déterminée", "Contrat d'Emploi à Durée Indéterminée",
-            "Contrat de Travail Indépendant", "Contrat de Bail Commercial",
-            "Accord de Non-Divulgation", "Contrat de Bail Résidentiel",
-            "Contrat de Prestation de Services", "Contrat de Promesse de Vente d'Actif Commercial"
-        ]
-    }
+    # Simple heuristics for headings / lists
+    def is_heading(line: str) -> bool:
+        if language == "Arabic":
+            return bool(re.match(r"^(المادة|البند|الديباجة|الملحق|\d+[\.\)] )", line))
+        return line.startswith(("Section", "Article", "Clause")) or bool(re.match(r"^\d+[\.\)] ", line))
 
-    # Define heading patterns based on language
-    heading_patterns = {
-        "Arabic": [
-            r"^(الأطراف المتعاقدة|تفاصيل الموظف|تفاصيل الطلب|الإقرار|الجدول الزمني المقترح|تفاصيل إضافية|قرار المدير|مسائل متفق عليها أخرى|إجراءات المراجعة|المنصب والقسم|مدة العقد|الراتب والمزايا|ساعات العمل|فترة التجربة|الإنهاء|السرية|ترتيبات العمل عن بعد|المادة \(\d+\):|البند \(\d+\)|الديباجة|الملحق \d+)"
-        ],
-        "English": [
-            r"^(PARTIES TO THIS AGREEMENT|EMPLOYEE DETAILS|REQUEST DETAILS|ACKNOWLEDGEMENT|PROPOSED WORK SCHEDULE|ADDITIONAL DETAILS|MANAGER DECISION|OTHER AGREED MATTERS|REVIEW PROCEDURES|POSITION AND DEPARTMENT|CONTRACT TERM|SALARY AND BENEFITS|WORKING HOURS|PROBATION PERIOD|TERMINATION|CONFIDENTIALITY|REMOTE WORK ARRANGEMENTS|Article \(\d+\):|Clause \(\d+\)|Preamble|Appendix \d+)"
-        ],
-        "French": [
-            r"^(PARTIES AU PRÉSENT CONTRAT|DÉTAILS DE L'EMPLOYÉ|DÉTAILS DE LA DEMANDE|RECONNAISSANCE|CALENDRIER DE TRAVAIL PROPOSÉ|DÉTAILS SUPPLÉMENTAIRES|DÉCISION DU MANAGER|AUTRES QUESTIONS CONVENUES|PROCÉDURES DE RÉVISION|POSTE ET DÉPARTEMENT|DURÉE DU CONTRAT|SALAIRE ET AVANTAGES|HEURES DE TRAVAIL|PÉRIODE D'ESSAI|RÉSILIATION|CONFIDENTIALITÉ|ARRANGEMENTS DE TRAVAIL À DISTANCE|Article \(\d+\):|Clause \(\d+\)|Préambule|Annexe \d+)"
-        ]
-    }
+    def is_list_item(line: str) -> bool:
+        return bool(re.match(r"^[A-Z]\.|^\d+\.|^-\s|^•\s", line))
 
-    for line in lines:
-        line = line.strip()
+    for raw in lines:
+        line = raw.strip()
         if not line:
-            content.append(Spacer(1, 0.1 * inch))
+            flowables.append(Spacer(1, 6))
             continue
 
-        # Handle Title
-        if line in title_patterns[language]:
-            content.append(Paragraph(line, title_style))
-            content.append(Spacer(1, 0.2 * inch))
-            continue
+        if language == "Arabic":
+            processed = shape_arabic(line)  # <<< CHANGED: single shaping point
+            style = st['arabic_heading'] if is_heading(line) else st['arabic_body']
+            if is_list_item(line):
+                style = st['list_style']
+            flowables.append(Paragraph(processed, style))
+        else:
+            style = st['english_body']
+            txt = line
+            if is_heading(line):
+                txt = f"<b>{escape_pdf_text(line)}</b>"
+            else:
+                txt = escape_pdf_text(line)
+            flowables.append(Paragraph(txt, style))
 
-        # Handle Headings
-        if any(re.match(pattern, line) for pattern in heading_patterns[language]):
-            content.append(Paragraph(f"<b>{line}</b>", heading_style))
-            in_table = False
-            if table_data:
-                table = Table(table_data, colWidths=[100, 150, 150])
-                table.setStyle(TableStyle([
-                    ('GRID', (0,0), (-1,-1), 1, colors.black),
-                    ('FONT', (0,0), (-1,0), 'Helvetica-Bold'),
-                    ('FONT', (0,1), (-1,-1), 'Helvetica'),
-                    ('ALIGN', (0,0), (-1,-1), 'LEFT'),
-                    ('VALIGN', (0,0), (-1,-1), 'MIDDLE'),
-                    ('FONTSIZE', (0,0), (-1,-1), 10),
-                ]))
-                content.append(table)
-                table_data = []
-            if line in ["PROPOSED WORK SCHEDULE", "الجدول الزمني المقترح", "CALENDRIER DE TRAVAIL PROPOSÉ"]:
-                in_table = True
-                table_data.append(["Day" if language == "English" else "Jour" if language == "French" else "اليوم",
-                                  "Times (e.g. 9am-5pm)" if language == "English" else "Horaires (par ex. 9h-17h)" if language == "French" else "الأوقات (مثل 9 صباحًا - 5 مساءً)",
-                                  "Location (e.g. Office/Home)" if language == "English" else "Lieu (par ex. Bureau/Domicile)" if language == "French" else "الموقع (مثل المكتب/المنزل)"])
-            continue
+        flowables.append(Spacer(1, 3))
 
-        # Handle Table Rows
-        if in_table and re.match(r"^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت|الأحد|Lundi|Mardi|Mercredi|Jeudi|Vendredi|Samedi|Dimanche)\s*\|", line):
-            parts = line.split("|")
-            if len(parts) == 3:
-                table_data.append([parts[0].strip(), parts[1].strip(), parts[2].strip()])
-            continue
-
-        # Handle List Items
-        if re.match(r"^[A-Z]\.|^\d+\.|^-\s|^•\s", line):
-            content.append(Paragraph(line, list_style))
-            continue
-
-        # Handle Signatures
-        signature_keywords = {
-            "Arabic": ["التوقيع", "توقيع الموظف", "توقيع المدير", "توقيع صاحب العمل", "التاريخ"],
-            "English": ["Signature", "Employee Signature", "Manager Signature", "Employer Signature", "Date"],
-            "French": ["Signature", "Signature de l'Employé", "Signature du Manager", "Signature de l'Employeur", "Date"]
-        }
-        if any(line.startswith(keyword) for keyword in signature_keywords[language]):
-            content.append(Paragraph(line, body_style))
-            continue
-
-        # Default to Body Text
-        content.append(Paragraph(line, body_style))
-
-    # Append final table if exists
-    if table_data:
-        table = Table(table_data, colWidths=[100, 150, 150])
-        table.setStyle(TableStyle([
-            ('GRID', (0,0), (-1,-1), 1, colors.black),
-            ('FONT', (0,0), (-1,0), 'Helvetica-Bold'),
-            ('FONT', (0,1), (-1,-1), 'Helvetica'),
-            ('ALIGN', (0,0), (-1,-1), 'LEFT'),
-            ('VALIGN', (0,0), (-1,-1), 'MIDDLE'),
-            ('FONTSIZE', (0,0), (-1,-1), 10),
-        ]))
-        content.append(table)
-
-    # Add compliance notice
-    compliance_notice = {
-        "Arabic": "⚠️ يرجى مراجعة العقد من قبل محامٍ مقيم في تونس لضمان الامتثال.",
-        "English": "⚠️ Please have the contract reviewed by a Tunisian-based lawyer to ensure compliance.",
-        "French": "⚠️ Veuillez faire examiner le contrat par un avocat basé en Tunisie pour garantir la conformité."
+    # Add a simple compliance notice (no emoji to avoid missing-glyph issues)
+    notice = {
+        "Arabic": "تنبيه: يرجى مراجعة العقد من قبل محامٍ مقيم في تونس لضمان الامتثال.",
+        "English": "Note: Please have the contract reviewed by a Tunisian-based lawyer to ensure compliance.",
+        "French": "Remarque : Veuillez faire examiner le contrat par un avocat basé en Tunisie pour garantir la conformité."
     }
-    content.append(Spacer(1, 0.2 * inch))
-    content.append(Paragraph(compliance_notice[language], body_style))
+    flowables.append(Spacer(1, 12))
+    if language == "Arabic":
+        flowables.append(Paragraph(shape_arabic(notice["Arabic"]), st['arabic_body']))
+    else:
+        flowables.append(Paragraph(escape_pdf_text(notice[language]), st['english_body']))
 
-    return content
+    return flowables
 
 # === Generate PDF ===
 @retry(tries=3, delay=2, backoff=2)
 def generate_pdf(details: Dict, contract_ref: str, output_path: str) -> bool:
     try:
-        # Validate details
         template_path = details.get("template_path")
         language = details.get("language", "Arabic")
         if not template_path:
             logging.error("No template path found in details")
-            print("❌ No template path found in details")
+            print("No template path found in details")
             return False
+
         template, template_fields = read_template(template_path, language)
         for field in template_fields:
             if field not in details or not details[field]:
                 logging.error(f"Invalid or empty value for field: {field}")
-                print(f"❌ Invalid or empty value for field: {field}")
+                print(f"Invalid or empty value for field: {field}")
                 return False
 
-        # Read and fill template
         filled_template = fill_template(template, details)
 
-        # Preview filled template
-        print("\n📄 Preview of Filled Contract:")
+        # Preview
+        print("\nPreview of Filled Contract:")
         print("-" * 80)
         print(filled_template)
         print("-" * 80)
+
         confirm_prompt = {
             "Arabic": "هل معاينة العقد تبدو صحيحة؟ (نعم/لا): ",
             "English": "Does the contract preview look correct? (yes/no): ",
             "French": "L'aperçu du contrat semble-t-il correct ? (oui/non) : "
         }
         confirm = input(f"\n{confirm_prompt[language]}").strip().lower()
-        if confirm != ("yes" if language == "English" else "oui" if language == "French" else "نعم"):
-            print("❌ PDF generation cancelled. Please run RAG_AG.py to update details.")
+        if confirm not in ("yes", "oui", "نعم", "y", "o"):
+            print("PDF generation cancelled. Please run RAG_AG.py to update details.")
             return False
 
-        # Create PDF
         os.makedirs(os.path.dirname(output_path), exist_ok=True)
+
         doc = SimpleDocTemplate(
             output_path,
             pagesize=A4,
             rightMargin=inch,
             leftMargin=inch,
             topMargin=inch,
-            bottomMargin=inch
+            bottomMargin=inch,
+            title=f"Contract {contract_ref}",
+            author="Contract Generator"
         )
 
-        # Add header and footer
         def add_page_numbers(canvas, doc):
             page_num = canvas.getPageNumber()
             text = f"Page {page_num}  Contract Ref: {contract_ref}"
+            # Page footer can stay Latin
             canvas.setFont("Helvetica", 9)
             canvas.drawString(inch, 0.75 * inch, text)
 
-        # Generate flowables
         content = parse_template_to_flowables(filled_template, contract_ref, language)
+
+        # If you generate any tables in Arabic elsewhere, ensure their font is Amiri:
+        # Example: table.setStyle(TableStyle([('FONT', (0,0), (-1,-1), 'Amiri'), ... ]))
+
+        if not content:
+            logging.error("No content generated for PDF")
+            return False
+
         doc.build(content, onFirstPage=add_page_numbers, onLaterPages=add_page_numbers)
         logging.info(f"PDF generated successfully at {output_path}")
+        print(f"✅ PDF generated successfully at {output_path}")
         return True
+
     except Exception as e:
         logging.error(f"Error generating PDF: {e}")
         print(f"❌ Error generating PDF: {e}")
         return False
 
-# === Main Contract Generation Function ===
+# === Helpers ===
+def validate_arabic_content(text: str) -> bool:
+    if not text:
+        return False
+    arabic_chars = any('\u0600' <= char <= '\u06FF' for char in text)
+    n_ratio = text.count('n') / len(text) if text else 0
+    return arabic_chars and n_ratio < 0.5
+
+# === Orchestration ===
 def generate_contract():
-    # Load details from first agent
     details = load_contract_details()
     if not details:
         print("❌ Failed to load contract details. Ensure RAG_AG.py has run and saved all required details.")
         return
 
-    # Generate contract reference
     contract_ref = generate_contract_ref()
     print(f"📋 Generated Contract Reference: {contract_ref}")
 
-    # Define output path
     output_dir = "contracts"
     pdf_file = os.path.join(output_dir, f"contract_{contract_ref}.pdf")
 
-    # Generate PDF
     if not generate_pdf(details, contract_ref, pdf_file):
         print("❌ Failed to generate PDF. Check contract_generator.log for details.")
         return
@@ -404,9 +457,9 @@ def generate_contract():
     print(f"🎉 Contract PDF generated successfully at {pdf_file}")
     language = details.get("language", "Arabic")
     compliance_message = {
-        "Arabic": "⚠️ يرجى مراجعة العقد من قبل محامٍ مقيم في تونس لضمان الامتثال.",
-        "English": "⚠️ Please have the contract reviewed by a Tunisian-based lawyer to ensure compliance.",
-        "French": "⚠️ Veuillez faire examiner le contrat par un avocat basé en Tunisie pour garantir la conformité."
+        "Arabic": "تنبيه: يرجى مراجعة العقد من قبل محامٍ مقيم في تونس لضمان الامتثال.",
+        "English": "Note: Please have the contract reviewed by a Tunisian-based lawyer to ensure compliance.",
+        "French": "Remarque : Veuillez faire examiner le contrat par un avocat basé en Tunisie pour garantir la conformité."
     }
     print(compliance_message[language])
 
